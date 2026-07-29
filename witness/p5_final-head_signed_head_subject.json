@@ -1,0 +1,125 @@
+{
+ "signed_body": {
+  "domain": "cigna.flexnet.serve-root.v1",
+  "algorithm": "ed25519-sha256-rfc6962",
+  "gsid": "gs-d0423738da33785a0c81a65c95c0916c0d542bdb035e7089a5b9f0bf5e76433c",
+  "root_sha256": "112c9e65c4faf5515cd3737473e93f4da292f5a83f735e5aa920d9eb14891b78",
+  "tree_size": 21771730,
+  "leaf_format": "JCS(RFC 8785) over {surface, seq, row}; MTH per RFC 6962 with 0x00 leaf / 0x01 node domain separation",
+  "surface_order": [
+   {
+    "surface": "idx_code_catalog",
+    "route": "derived/code_catalog",
+    "rows": 33289,
+    "declared": 33289
+   },
+   {
+    "surface": "idx_code_summary",
+    "route": "derived/code_summary",
+    "rows": 42890,
+    "declared": 42890
+   },
+   {
+    "surface": "idx_code_text_variants",
+    "route": "derived/code_text_variants",
+    "rows": 17653,
+    "declared": 17653
+   },
+   {
+    "surface": "idx_npi_route",
+    "route": "derived/npi_route",
+    "rows": 585040,
+    "declared": 585040
+   },
+   {
+    "surface": "idx_pgid_route",
+    "route": "derived/pgid_route",
+    "rows": 12544,
+    "declared": 12544
+   },
+   {
+    "surface": "edge",
+    "route": "facts/edge",
+    "rows": 2383290,
+    "declared": 2383290
+   },
+   {
+    "surface": "grp",
+    "route": "facts/grp",
+    "rows": 187375,
+    "declared": 187375
+   },
+   {
+    "surface": "item",
+    "route": "facts/item",
+    "rows": 33289,
+    "declared": 33289
+   },
+   {
+    "surface": "meta",
+    "route": "facts/meta",
+    "rows": 4,
+    "declared": 4
+   },
+   {
+    "surface": "mod",
+    "route": "facts/mod",
+    "rows": 215899,
+    "declared": 215899
+   },
+   {
+    "surface": "nn",
+    "route": "facts/nn",
+    "rows": 12544,
+    "declared": 12544
+   },
+   {
+    "surface": "npi",
+    "route": "facts/npi",
+    "rows": 585040,
+    "declared": 585040
+   },
+   {
+    "surface": "occ",
+    "route": "facts/occ",
+    "rows": 6399159,
+    "declared": 6399159
+   },
+   {
+    "surface": "ppf",
+    "route": "facts/ppf",
+    "rows": 2757760,
+    "declared": 2757760
+   },
+   {
+    "surface": "pref",
+    "route": "facts/pref",
+    "rows": 12544,
+    "declared": 12544
+   },
+   {
+    "surface": "price",
+    "route": "facts/price",
+    "rows": 1317949,
+    "declared": 1317949
+   },
+   {
+    "surface": "rate",
+    "route": "facts/rate",
+    "rows": 1086036,
+    "declared": 1086036
+   },
+   {
+    "surface": "sc",
+    "route": "facts/sc",
+    "rows": 6089425,
+    "declared": 6089425
+   }
+  ],
+  "key_id": "a82a4958158c20fa0dc138514dbfadbd"
+ },
+ "signed_bytes_sha256": "9e4fdbf558a521fba265bf339c119b974b6972f48d4e5e04484ce2bd89d9bfb4",
+ "signature": "8835738d66b3b11461e0ab59d0965cc10cab4952f6c1526906e827f0d942215519c91c2a8afe396d9c98b3f06d2a34a8dca8d36b98365c2037026b897237120a",
+ "public_key": "d954d062ab9da8455b2005e5f4c3b6c2988a073b9594dbd73670c39dcd6ebdae",
+ "key_id": "a82a4958158c20fa0dc138514dbfadbd"
+}

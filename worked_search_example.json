@@ -15,7 +15,7 @@
   "signed_body": {
    "domain": "cigna.flexnet.search-postings.v1",
    "algorithm": "ed25519-sha256-rfc6962",
-   "gsid": "gs-86b0ffa55b86bec65eff1cffa2e2bb5baa15ffba310d7d1ca3c726d5461106b7",
+   "gsid": "gs-d0423738da33785a0c81a65c95c0916c0d542bdb035e7089a5b9f0bf5e76433c",
    "root_sha256": "05a77446574fdc7356bcc7b3ccffd41ae29fd4587a4c7a8c3fa25f94def9fe2b",
    "tree_size": 50942,
    "parent_root_sha256": "112c9e65c4faf5515cd3737473e93f4da292f5a83f735e5aa920d9eb14891b78",
@@ -29,8 +29,8 @@
    ],
    "key_id": "a82a4958158c20fa0dc138514dbfadbd"
   },
-  "signed_bytes_sha256": "4176aff2e3e3e07eb258f93f7df5dd75c1ef0e6eec63e10b2bae00fff55e56c8",
-  "signature": "30cfff1fab21a1f417f7289fdcc50e3ffab1bb56dd66652c477a35616885b82772fc85a91e3c2c7707f3de677febf0b59bdb1dbb078704ca00bdd73cb2b61a06",
+  "signed_bytes_sha256": "ba1d317920e232ffa2704eef41378d9608dade02222756e4aefd2586312b31d9",
+  "signature": "915e6d105c9f21d69a9ccb193a5cbd883d5c7433edab29405545c0f76362ce4f5bc14071386cf07fc657787c4d135b812fabf0c38a486ce772cee51fec21d708",
   "public_key": "d954d062ab9da8455b2005e5f4c3b6c2988a073b9594dbd73670c39dcd6ebdae",
   "key_id": "a82a4958158c20fa0dc138514dbfadbd"
  },
@@ -38,7 +38,7 @@
   "signed_body": {
    "domain": "cigna.flexnet.serve-root.v1",
    "algorithm": "ed25519-sha256-rfc6962",
-   "gsid": "gs-86b0ffa55b86bec65eff1cffa2e2bb5baa15ffba310d7d1ca3c726d5461106b7",
+   "gsid": "gs-d0423738da33785a0c81a65c95c0916c0d542bdb035e7089a5b9f0bf5e76433c",
    "root_sha256": "112c9e65c4faf5515cd3737473e93f4da292f5a83f735e5aa920d9eb14891b78",
    "tree_size": 21771730,
    "leaf_format": "JCS(RFC 8785) over {surface, seq, row}; MTH per RFC 6962 with 0x00 leaf / 0x01 node domain separation",
@@ -154,8 +154,8 @@
    ],
    "key_id": "a82a4958158c20fa0dc138514dbfadbd"
   },
-  "signed_bytes_sha256": "525df0910dfece50a4e57657c06740d9f887ea67c0a68c682a8c20b8c0c3e109",
-  "signature": "ecf7f0006875e6a61f7085f5a40227450ebe6ad5b51508ca55d2658cff8b50570ec70e5f5d07e68bf78d2ff3d98a490bdd234506733755c389f84388440e2603",
+  "signed_bytes_sha256": "9e4fdbf558a521fba265bf339c119b974b6972f48d4e5e04484ce2bd89d9bfb4",
+  "signature": "8835738d66b3b11461e0ab59d0965cc10cab4952f6c1526906e827f0d942215519c91c2a8afe396d9c98b3f06d2a34a8dca8d36b98365c2037026b897237120a",
   "public_key": "d954d062ab9da8455b2005e5f4c3b6c2988a073b9594dbd73670c39dcd6ebdae",
   "key_id": "a82a4958158c20fa0dc138514dbfadbd"
  },
