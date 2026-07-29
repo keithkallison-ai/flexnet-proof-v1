@@ -1,0 +1,453 @@
+{
+ "packet": "Cigna FlexNet authenticated complete /search answer",
+ "query": {
+  "code": "0001U",
+  "type": "CPT"
+ },
+ "matches": 2,
+ "range": [
+  0,
+  2
+ ],
+ "posting_tree_size": 50942,
+ "posting_root_sha256": "05a77446574fdc7356bcc7b3ccffd41ae29fd4587a4c7a8c3fa25f94def9fe2b",
+ "signed_posting_head": {
+  "signed_body": {
+   "domain": "cigna.flexnet.search-postings.v1",
+   "algorithm": "ed25519-sha256-rfc6962",
+   "gsid": "gs-86b0ffa55b86bec65eff1cffa2e2bb5baa15ffba310d7d1ca3c726d5461106b7",
+   "root_sha256": "05a77446574fdc7356bcc7b3ccffd41ae29fd4587a4c7a8c3fa25f94def9fe2b",
+   "tree_size": 50942,
+   "parent_root_sha256": "112c9e65c4faf5515cd3737473e93f4da292f5a83f735e5aa920d9eb14891b78",
+   "parent_tree_size": 21771730,
+   "leaf_format": "JCS(RFC 8785) over {code,type,target_surface,target_seq,target_leaf_hash}",
+   "selector_order": [
+    "billing_code",
+    "billing_code_type",
+    "target_surface",
+    "target_seq"
+   ],
+   "key_id": "a82a4958158c20fa0dc138514dbfadbd"
+  },
+  "signed_bytes_sha256": "4176aff2e3e3e07eb258f93f7df5dd75c1ef0e6eec63e10b2bae00fff55e56c8",
+  "signature": "30cfff1fab21a1f417f7289fdcc50e3ffab1bb56dd66652c477a35616885b82772fc85a91e3c2c7707f3de677febf0b59bdb1dbb078704ca00bdd73cb2b61a06",
+  "public_key": "d954d062ab9da8455b2005e5f4c3b6c2988a073b9594dbd73670c39dcd6ebdae",
+  "key_id": "a82a4958158c20fa0dc138514dbfadbd"
+ },
+ "main_signed_head": {
+  "signed_body": {
+   "domain": "cigna.flexnet.serve-root.v1",
+   "algorithm": "ed25519-sha256-rfc6962",
+   "gsid": "gs-86b0ffa55b86bec65eff1cffa2e2bb5baa15ffba310d7d1ca3c726d5461106b7",
+   "root_sha256": "112c9e65c4faf5515cd3737473e93f4da292f5a83f735e5aa920d9eb14891b78",
+   "tree_size": 21771730,
+   "leaf_format": "JCS(RFC 8785) over {surface, seq, row}; MTH per RFC 6962 with 0x00 leaf / 0x01 node domain separation",
+   "surface_order": [
+    {
+     "surface": "idx_code_catalog",
+     "route": "derived/code_catalog",
+     "rows": 33289,
+     "declared": 33289
+    },
+    {
+     "surface": "idx_code_summary",
+     "route": "derived/code_summary",
+     "rows": 42890,
+     "declared": 42890
+    },
+    {
+     "surface": "idx_code_text_variants",
+     "route": "derived/code_text_variants",
+     "rows": 17653,
+     "declared": 17653
+    },
+    {
+     "surface": "idx_npi_route",
+     "route": "derived/npi_route",
+     "rows": 585040,
+     "declared": 585040
+    },
+    {
+     "surface": "idx_pgid_route",
+     "route": "derived/pgid_route",
+     "rows": 12544,
+     "declared": 12544
+    },
+    {
+     "surface": "edge",
+     "route": "facts/edge",
+     "rows": 2383290,
+     "declared": 2383290
+    },
+    {
+     "surface": "grp",
+     "route": "facts/grp",
+     "rows": 187375,
+     "declared": 187375
+    },
+    {
+     "surface": "item",
+     "route": "facts/item",
+     "rows": 33289,
+     "declared": 33289
+    },
+    {
+     "surface": "meta",
+     "route": "facts/meta",
+     "rows": 4,
+     "declared": 4
+    },
+    {
+     "surface": "mod",
+     "route": "facts/mod",
+     "rows": 215899,
+     "declared": 215899
+    },
+    {
+     "surface": "nn",
+     "route": "facts/nn",
+     "rows": 12544,
+     "declared": 12544
+    },
+    {
+     "surface": "npi",
+     "route": "facts/npi",
+     "rows": 585040,
+     "declared": 585040
+    },
+    {
+     "surface": "occ",
+     "route": "facts/occ",
+     "rows": 6399159,
+     "declared": 6399159
+    },
+    {
+     "surface": "ppf",
+     "route": "facts/ppf",
+     "rows": 2757760,
+     "declared": 2757760
+    },
+    {
+     "surface": "pref",
+     "route": "facts/pref",
+     "rows": 12544,
+     "declared": 12544
+    },
+    {
+     "surface": "price",
+     "route": "facts/price",
+     "rows": 1317949,
+     "declared": 1317949
+    },
+    {
+     "surface": "rate",
+     "route": "facts/rate",
+     "rows": 1086036,
+     "declared": 1086036
+    },
+    {
+     "surface": "sc",
+     "route": "facts/sc",
+     "rows": 6089425,
+     "declared": 6089425
+    }
+   ],
+   "key_id": "a82a4958158c20fa0dc138514dbfadbd"
+  },
+  "signed_bytes_sha256": "525df0910dfece50a4e57657c06740d9f887ea67c0a68c682a8c20b8c0c3e109",
+  "signature": "ecf7f0006875e6a61f7085f5a40227450ebe6ad5b51508ca55d2658cff8b50570ec70e5f5d07e68bf78d2ff3d98a490bdd234506733755c389f84388440e2603",
+  "public_key": "d954d062ab9da8455b2005e5f4c3b6c2988a073b9594dbd73670c39dcd6ebdae",
+  "key_id": "a82a4958158c20fa0dc138514dbfadbd"
+ },
+ "left_boundary_included": false,
+ "right_boundary_included": true,
+ "proof_items_total": 3,
+ "proof_page": 0,
+ "proof_page_size": 128,
+ "returned": 3,
+ "has_more": false,
+ "next_proof_page": null,
+ "items": [
+  {
+   "posting_index": 0,
+   "posting": {
+    "code": "0001U",
+    "target_leaf_hash": "e83048d5ffd5bd2069c44c1a1d2b6eb39d26d21ba8fd0563da008c9c48a12245",
+    "target_seq": 8749,
+    "target_surface": "idx_code_catalog",
+    "type": "CPT"
+   },
+   "posting_proof": [
+    "041dae5566f97a0fc83e1ca47be0146b2c1d83fc4b2227d75dff6c2330bac722",
+    "72ff1d7e7545c2c9ccc7b3494d307e5fcc3dd370f5d54f2ffec5b97a39d3f786",
+    "0331ee665c4d67ab7d97c940bbfbcd121eeb9c3496612a14ff1dca9ff79a99f7",
+    "6bb47cb0a3a47dfb5086fff4d8758ff6a7630195dd453cc46c5b40bfafe75cf6",
+    "81b00e8518a96a1a27681b48812f9928f5c23f751078c4454eaf67bd4b703aa2",
+    "9015cbae9e95d985d690bcf4e1c2186b96d9cfb88eba8ee1a035d19a5c262f8c",
+    "a83d36769b4ff112f6f5871667b1e562646dc512251960be0a92cf518c21f73b",
+    "c69a250d042e6511f55149e3bebb850a31e94634087e013c33f9c1cb6a503665",
+    "e043ea082e0603b9fe176bbb1c2cb94fa389f1b5f13d852d0038cd378c977c30",
+    "aeb73ce0f9ed7605d7d682842680e70d5bf1bf19e3dba4a5fba37b68d2c3579b",
+    "947ad1e8075af493d34de96082f90c915fa3046716f3a4e4442d4ffad7581ed4",
+    "50eeafaef2a01b5b12947cf0bf8e8d29def2db3faa321f3c6f8abae98cb233c3",
+    "b8cd4ad911b77d47843b0a08454d1d1beafe544e1ba0864ff6c136cc249b201d",
+    "4d94a85e174bcee2708c8f72a75cc0f034a04f16e1dd18c45ad2683bdb2897df",
+    "4feb275f808514b82af87bdd4d64bb960a5b1674dbb03106731a02dc225ebb17",
+    "cc2c953ab42675ecd1ecd1aef92307073e5ce5161ca631f1660cb014f87bf281"
+   ],
+   "row": {
+    "billing_code": "0001U",
+    "billing_code_type": "CPT",
+    "billing_code_type_version": "2026",
+    "description": "RBC DNA HEA 35 AG 11 BLD GRP",
+    "item_seq": 8749,
+    "n_price_occurrences": 7,
+    "n_provider_price_facts": 9,
+    "n_rates": 7,
+    "name": "RBC DNA HEA 35 AG 11 BLD GRP",
+    "negotiation_arrangement": "ffs",
+    "p_billing_code": 2,
+    "p_billing_code_type": 2,
+    "p_billing_code_type_version": 2,
+    "p_description": 2,
+    "p_name": 2,
+    "p_negotiation_arrangement": 2,
+    "rates_arr_state": 3
+   },
+   "target_proof": {
+    "packet": "Cigna FlexNet inclusion proof for one committed served row",
+    "coordinate": {
+     "surface": "idx_code_catalog",
+     "seq": 8749,
+     "index": 8749
+    },
+    "leaf_hash": "e83048d5ffd5bd2069c44c1a1d2b6eb39d26d21ba8fd0563da008c9c48a12245",
+    "tree_size": 21771730,
+    "root_sha256": "112c9e65c4faf5515cd3737473e93f4da292f5a83f735e5aa920d9eb14891b78",
+    "proof": [
+     "98cad95004508647a802bbde2a5d55383d7e25af043b35f43458d883cd7f9dd4",
+     "bac0fd2f5b97815c68e3f592994a48e8b4857e26d27f2a5d1475fb74add0bd9a",
+     "81311532e928fba811f8a1f9c68aaa6054e3aa107514158dc9e74407481bfe18",
+     "cd4bb8bb1e62cb2ac3c6eeb313157363e56c189fa5dd1ba3f0bc490b58a6ba23",
+     "1a8918f43c37d0bb55de898c9f5fb5b75a0c440b6010988c82d6e345825aa1e9",
+     "bd2d558b105e3d2b2250701c1890181f8f35b9342320bef39ae349d3bbef974c",
+     "625c4ea325840c66fec0751357322eb824beb4aa1c5280da47f978f8dd653688",
+     "ce0ae871c44429912fce7026e9a99e66cf2ef4794c386203028108c1faf68d7f",
+     "6b92fc4ee3df7144b8c057a02ff48dbf3e424d7a5a27708cc0d5b8032918181f",
+     "64f5e68d9cc1558a86b6b7c79a16ba184e925631f925b9fbf65e095b7dcb8265",
+     "0b97a5b5fad05c25d62fe52c6400495ea28ba60b8bb888624b408af1b37262ee",
+     "fea35e65c477861b419dd42fbbaefe8deb3780687a44810716203394ec061779",
+     "18045e416c7e7b3ca46154e3ca4b07e03a6cc677c1951a23256dc6f5acd3db26",
+     "7ec7730cdf2bf49dc7ac6cfdb66ad2fe790c627ddfe6140259aa5fdd32012a72",
+     "5979d1ee24b569b886a40a626095b7bf7327e31a1b1fbc72edee456136f71471",
+     "e13a8493777448276204163cd85c4986c38b31a33497ee25165f6ddd7c516985",
+     "76e770bd15057d997dbb24d64992b1eea128db9e41971a6069d12a04eea0c23c",
+     "4021e44dd9d3633337abee5b114de7bdb438e65d6531eab177eed14f6fbae35c",
+     "d3718c26f7281d1f8f30a6f8bd1737f12ff94f8240cdb0927eade41ec7b21800",
+     "fdedd75b0668dcae371f9683fc74c4f981d118bbd30d786da09b281177e1b15d",
+     "823a1286ef69ee4699668b700f11163e0eb5cccd1328c89d3039e2b703d57d23",
+     "bddf564b6e63aaa6b291bfcd32237b0d71be0b3fb7d479d9d396dae26b5c3c1c",
+     "56f94b90da37f7aae6a891d4609fa46a8f3568ff732f234281c792e8f50f500d",
+     "03dc56860d2596afdb476131c1729a79a1235a8510fc7cbf6fa99223913b0b2c",
+     "251a6826806420e4f7cb6ddb822cfadee16d3fcc9dadf8f5d550b8d2b1f1aa07"
+    ],
+    "leaf_spec": {
+     "entry": "JCS(RFC 8785) of {surface, seq, row}, UTF-8",
+     "leaf_hash": "SHA-256(0x00 || entry)",
+     "node_hash": "SHA-256(0x01 || left || right)",
+     "tree": "RFC 6962 section 2.1, no padding"
+    },
+    "equivalence_level": "RFC 6962 membership in the signed L_JCS serve commitment",
+    "does_NOT_prove": [
+     "fidelity to Cigna by itself; capture plus the byte emitter discharge that",
+     "completeness of a filtered answer; membership of one row cannot establish count",
+     "an external timestamp or publication; this is an unpromoted local candidate"
+    ]
+   }
+  },
+  {
+   "posting_index": 1,
+   "posting": {
+    "code": "0001U",
+    "target_leaf_hash": "4287d8b2854cf4411a00f9ce02dd199592d9358da7d1f79fe405c06ec76edaf4",
+    "target_seq": 0,
+    "target_surface": "idx_code_text_variants",
+    "type": "CPT"
+   },
+   "posting_proof": [
+    "447e3e118511582482393d3d1a05ab160c8e19abbb4bb19e220122e861f23545",
+    "72ff1d7e7545c2c9ccc7b3494d307e5fcc3dd370f5d54f2ffec5b97a39d3f786",
+    "0331ee665c4d67ab7d97c940bbfbcd121eeb9c3496612a14ff1dca9ff79a99f7",
+    "6bb47cb0a3a47dfb5086fff4d8758ff6a7630195dd453cc46c5b40bfafe75cf6",
+    "81b00e8518a96a1a27681b48812f9928f5c23f751078c4454eaf67bd4b703aa2",
+    "9015cbae9e95d985d690bcf4e1c2186b96d9cfb88eba8ee1a035d19a5c262f8c",
+    "a83d36769b4ff112f6f5871667b1e562646dc512251960be0a92cf518c21f73b",
+    "c69a250d042e6511f55149e3bebb850a31e94634087e013c33f9c1cb6a503665",
+    "e043ea082e0603b9fe176bbb1c2cb94fa389f1b5f13d852d0038cd378c977c30",
+    "aeb73ce0f9ed7605d7d682842680e70d5bf1bf19e3dba4a5fba37b68d2c3579b",
+    "947ad1e8075af493d34de96082f90c915fa3046716f3a4e4442d4ffad7581ed4",
+    "50eeafaef2a01b5b12947cf0bf8e8d29def2db3faa321f3c6f8abae98cb233c3",
+    "b8cd4ad911b77d47843b0a08454d1d1beafe544e1ba0864ff6c136cc249b201d",
+    "4d94a85e174bcee2708c8f72a75cc0f034a04f16e1dd18c45ad2683bdb2897df",
+    "4feb275f808514b82af87bdd4d64bb960a5b1674dbb03106731a02dc225ebb17",
+    "cc2c953ab42675ecd1ecd1aef92307073e5ce5161ca631f1660cb014f87bf281"
+   ],
+   "row": {
+    "billing_code": "0001U",
+    "billing_code_type": "CPT",
+    "n_items": 1,
+    "n_text_variants": 1,
+    "p_billing_code": 2,
+    "p_billing_code_type": 2
+   },
+   "target_proof": {
+    "packet": "Cigna FlexNet inclusion proof for one committed served row",
+    "coordinate": {
+     "surface": "idx_code_text_variants",
+     "seq": 0,
+     "index": 76179
+    },
+    "leaf_hash": "4287d8b2854cf4411a00f9ce02dd199592d9358da7d1f79fe405c06ec76edaf4",
+    "tree_size": 21771730,
+    "root_sha256": "112c9e65c4faf5515cd3737473e93f4da292f5a83f735e5aa920d9eb14891b78",
+    "proof": [
+     "6703f6596d1912c359046e8159af6c68257ea6261f7e161879562281a373cb72",
+     "0aa0ea2b7d86e4fcbeeda62488d7e4f98b802073b7f6e8e318779bf1f79599dd",
+     "eb01af39c7b6dd45c2df0f2b938abd4633ba699fa1c25ec074b6b87d336a47e7",
+     "2a96e4df57fc1c135aa60e7ab014d5e91443af73e9fe41d9161ff1eaefde778b",
+     "2f31398b8a5f681b514345a02df83ad01390c7054c930e0bbd14f391ce6d3395",
+     "e20f1e8efc32bd50f29828e0eaeac45f017a39e383aaf11a449df3371c306311",
+     "1ad482cb1a310c7ee998323e8d6e7dcfb9b64afb8634e806271cf8b263001c1e",
+     "23111d3ecfd748ef1c49e8377dc8546c300236351503b177e8683bbff86f89ac",
+     "6f91ba52e389b9610502092f2393c20230c259cf9e6967f8418fcc7dbf8e9e2d",
+     "d096d5a4514dbcc173c8619bc486d9e9c7fb5788a943279799fcc135828d8d8e",
+     "6052829f8153056333bd572fe24de5c5eb834c83227f0fbc05d1b02098157af5",
+     "6b687b2ad050ba220c6d6168d98669ca4c8f0e41b8c0a1c60b78dbb4eb75002a",
+     "d4fcdce187e14535896e7dbc0a1bd8d0a68bae315615d4b0790ca1d4d5e85f08",
+     "9cf9800027535a8b537703d3e9f533bdda198c82604b8680ef6b156b610b1eeb",
+     "d2eef1f547999bad6810e79983177eb507e1b85241c2082bfe1ec88fae93f72f",
+     "487b4af9ae8b7b7fb2e45af192fde5e06ce953f4a4d2444262880c34f2a6f92a",
+     "71cf5c24edc627bcc4d0e2e0bc883ae0dc235dfb14000750d7421995737a2e4b",
+     "4021e44dd9d3633337abee5b114de7bdb438e65d6531eab177eed14f6fbae35c",
+     "d3718c26f7281d1f8f30a6f8bd1737f12ff94f8240cdb0927eade41ec7b21800",
+     "fdedd75b0668dcae371f9683fc74c4f981d118bbd30d786da09b281177e1b15d",
+     "823a1286ef69ee4699668b700f11163e0eb5cccd1328c89d3039e2b703d57d23",
+     "bddf564b6e63aaa6b291bfcd32237b0d71be0b3fb7d479d9d396dae26b5c3c1c",
+     "56f94b90da37f7aae6a891d4609fa46a8f3568ff732f234281c792e8f50f500d",
+     "03dc56860d2596afdb476131c1729a79a1235a8510fc7cbf6fa99223913b0b2c",
+     "251a6826806420e4f7cb6ddb822cfadee16d3fcc9dadf8f5d550b8d2b1f1aa07"
+    ],
+    "leaf_spec": {
+     "entry": "JCS(RFC 8785) of {surface, seq, row}, UTF-8",
+     "leaf_hash": "SHA-256(0x00 || entry)",
+     "node_hash": "SHA-256(0x01 || left || right)",
+     "tree": "RFC 6962 section 2.1, no padding"
+    },
+    "equivalence_level": "RFC 6962 membership in the signed L_JCS serve commitment",
+    "does_NOT_prove": [
+     "fidelity to Cigna by itself; capture plus the byte emitter discharge that",
+     "completeness of a filtered answer; membership of one row cannot establish count",
+     "an external timestamp or publication; this is an unpromoted local candidate"
+    ]
+   }
+  },
+  {
+   "posting_index": 2,
+   "posting": {
+    "code": "0002M",
+    "target_leaf_hash": "e1f1e1b923fb736d1a4dc7adbc2aab2e3f80e8023b97f0798fb2f371543bca6a",
+    "target_seq": 17270,
+    "target_surface": "idx_code_catalog",
+    "type": "CPT"
+   },
+   "posting_proof": [
+    "ffd824cc1a3e239241f3795f125e827fe43cea3f5d00cfe466ddb00a9cdf24ac",
+    "a44d68ed7178e6babfb4cf4a49cee97c24fb597ce88793ccd3868093110562f2",
+    "0331ee665c4d67ab7d97c940bbfbcd121eeb9c3496612a14ff1dca9ff79a99f7",
+    "6bb47cb0a3a47dfb5086fff4d8758ff6a7630195dd453cc46c5b40bfafe75cf6",
+    "81b00e8518a96a1a27681b48812f9928f5c23f751078c4454eaf67bd4b703aa2",
+    "9015cbae9e95d985d690bcf4e1c2186b96d9cfb88eba8ee1a035d19a5c262f8c",
+    "a83d36769b4ff112f6f5871667b1e562646dc512251960be0a92cf518c21f73b",
+    "c69a250d042e6511f55149e3bebb850a31e94634087e013c33f9c1cb6a503665",
+    "e043ea082e0603b9fe176bbb1c2cb94fa389f1b5f13d852d0038cd378c977c30",
+    "aeb73ce0f9ed7605d7d682842680e70d5bf1bf19e3dba4a5fba37b68d2c3579b",
+    "947ad1e8075af493d34de96082f90c915fa3046716f3a4e4442d4ffad7581ed4",
+    "50eeafaef2a01b5b12947cf0bf8e8d29def2db3faa321f3c6f8abae98cb233c3",
+    "b8cd4ad911b77d47843b0a08454d1d1beafe544e1ba0864ff6c136cc249b201d",
+    "4d94a85e174bcee2708c8f72a75cc0f034a04f16e1dd18c45ad2683bdb2897df",
+    "4feb275f808514b82af87bdd4d64bb960a5b1674dbb03106731a02dc225ebb17",
+    "cc2c953ab42675ecd1ecd1aef92307073e5ce5161ca631f1660cb014f87bf281"
+   ],
+   "row": {
+    "billing_code": "0002M",
+    "billing_code_type": "CPT",
+    "billing_code_type_version": "2026",
+    "description": "LIVER DIS 10 ASSAYS W/ASH",
+    "item_seq": 17270,
+    "n_price_occurrences": 12,
+    "n_provider_price_facts": 20,
+    "n_rates": 12,
+    "name": "LIVER DIS 10 ASSAYS W/ASH",
+    "negotiation_arrangement": "ffs",
+    "p_billing_code": 2,
+    "p_billing_code_type": 2,
+    "p_billing_code_type_version": 2,
+    "p_description": 2,
+    "p_name": 2,
+    "p_negotiation_arrangement": 2,
+    "rates_arr_state": 3
+   },
+   "target_proof": {
+    "packet": "Cigna FlexNet inclusion proof for one committed served row",
+    "coordinate": {
+     "surface": "idx_code_catalog",
+     "seq": 17270,
+     "index": 17270
+    },
+    "leaf_hash": "e1f1e1b923fb736d1a4dc7adbc2aab2e3f80e8023b97f0798fb2f371543bca6a",
+    "tree_size": 21771730,
+    "root_sha256": "112c9e65c4faf5515cd3737473e93f4da292f5a83f735e5aa920d9eb14891b78",
+    "proof": [
+     "3d8d34e356b0cc08ed1dc62ea42dc5b3abec13efb63bf0ab970d1b2e0f5a154d",
+     "3dacb5e9ca54be1fecc88bfb08e1baad924df2a1c5a773932d97696d343a50ac",
+     "41df3086886545389f98cdce451125e0d0050328278c7687f49c086077987af8",
+     "627a5bc8ca8a58b54a22b4ce3fc96c1748cb73b104ad6e601dfb7c4989cf4bc5",
+     "fa911684118d9fe0a5d120d1db1bd909f274ec569613145b867c5b57bfd32725",
+     "b0e3d69f143342f95ad1d3db9910d329fb13263195a77e1da966bcc3094580a6",
+     "4655be9ddaa45bbd667d930cfc3e1c71c6b7f7c74f90abebc16dca76f519ab27",
+     "e9415d6d5489d70fca9fb1626cd398c5e0c17169c25178a7265a9dc54f52b04f",
+     "f3b8538b8d90dde26da15c177d9ad550d64c0e6863a23a2a72dc7058aa5fd656",
+     "67c0ccba9cd48438a2b07e79e86bc4ebb736035b2551022a41fda47512f266a7",
+     "8148dbc383e08a492ad47b52f3f0a9b8db618cf06e9c9e8af1fffa6990f697c9",
+     "07886c21544f0b104abb0285a6e2d9eb84b993c2561fd84955a413f355daa58a",
+     "c5d62424fa12c2aa51076e5395d6d500f4982041c4c8757f2f2f7a4e4215d396",
+     "2bd1d08c84900d398a164b9dbd56f90f28647ca9dea3688087ce385e00f3bb77",
+     "49788a27c0e43e57bec0045c3f73183a61142fcd98b34726b3d895f8ec4e9552",
+     "e13a8493777448276204163cd85c4986c38b31a33497ee25165f6ddd7c516985",
+     "76e770bd15057d997dbb24d64992b1eea128db9e41971a6069d12a04eea0c23c",
+     "4021e44dd9d3633337abee5b114de7bdb438e65d6531eab177eed14f6fbae35c",
+     "d3718c26f7281d1f8f30a6f8bd1737f12ff94f8240cdb0927eade41ec7b21800",
+     "fdedd75b0668dcae371f9683fc74c4f981d118bbd30d786da09b281177e1b15d",
+     "823a1286ef69ee4699668b700f11163e0eb5cccd1328c89d3039e2b703d57d23",
+     "bddf564b6e63aaa6b291bfcd32237b0d71be0b3fb7d479d9d396dae26b5c3c1c",
+     "56f94b90da37f7aae6a891d4609fa46a8f3568ff732f234281c792e8f50f500d",
+     "03dc56860d2596afdb476131c1729a79a1235a8510fc7cbf6fa99223913b0b2c",
+     "251a6826806420e4f7cb6ddb822cfadee16d3fcc9dadf8f5d550b8d2b1f1aa07"
+    ],
+    "leaf_spec": {
+     "entry": "JCS(RFC 8785) of {surface, seq, row}, UTF-8",
+     "leaf_hash": "SHA-256(0x00 || entry)",
+     "node_hash": "SHA-256(0x01 || left || right)",
+     "tree": "RFC 6962 section 2.1, no padding"
+    },
+    "equivalence_level": "RFC 6962 membership in the signed L_JCS serve commitment",
+    "does_NOT_prove": [
+     "fidelity to Cigna by itself; capture plus the byte emitter discharge that",
+     "completeness of a filtered answer; membership of one row cannot establish count",
+     "an external timestamp or publication; this is an unpromoted local candidate"
+    ]
+   }
+  }
+ ],
+ "verification_rule": "fetch every page; posting indices must be consecutive; verify both trees; inside entries must match the query and outside entries must strictly bound it"
+}

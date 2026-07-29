@@ -1,0 +1,221 @@
+{
+ "gate": "FlexNet P5 independent RFC 3161 timestamp witness",
+ "utc": "2026-07-29T08:03:34Z",
+ "all_green": true,
+ "provider": {
+  "name": "FreeTSA",
+  "timestamp_url": "https://freetsa.org/tsr",
+  "documentation_url": "https://freetsa.org/index_en.php",
+  "tsa_certificate_url": "https://freetsa.org/files/tsa.crt",
+  "ca_certificate_url": "https://freetsa.org/files/cacert.pem",
+  "http_response": {
+   "status": 200,
+   "content_type": "application/timestamp-reply",
+   "date": "Wed, 29 Jul 2026 08:03:35 GMT",
+   "server": "nginx",
+   "bytes": 4665
+  }
+ },
+ "subject": {
+  "file": "p5_old-head_signed_head_subject.json",
+  "sha256": "47f6aaec87ea9b021719aafa5488db192d54bd2fda05d1a1dad03c161987959e",
+  "sha512": "a8ae5b6e0917a70a8c659302785bbec730fb3d7cea10115933f8ddaf499e569c3a01959794da3f276c2017ffb51eac86cd11a5ae653fc79d1172b80f69dd8690",
+  "bytes": 2818,
+  "gsid": "gs-86b0ffa55b86bec65eff1cffa2e2bb5baa15ffba310d7d1ca3c726d5461106b7",
+  "root_sha256": "112c9e65c4faf5515cd3737473e93f4da292f5a83f735e5aa920d9eb14891b78",
+  "key_id": "a82a4958158c20fa0dc138514dbfadbd"
+ },
+ "artifacts": {
+  "p5_old-head_signed_head_subject.json": {
+   "sha256": "47f6aaec87ea9b021719aafa5488db192d54bd2fda05d1a1dad03c161987959e",
+   "bytes": 2818
+  },
+  "p5_old-head_timestamp.tsq": {
+   "sha256": "7570afcdf60b763cea1f6cfa406992a2e02178b36d53f480d8200f0f4f596f57",
+   "bytes": 91
+  },
+  "p5_old-head_timestamp.tsr": {
+   "sha256": "8017ad6d0c0f0c1748b3bccf1b3ad1d46a2652863072597787d4e8281dc82001",
+   "bytes": 4665
+  },
+  "p5_old-head_timestamp.tsq.b64": {
+   "sha256": "3eb04b86673fd194c57ce521209c91b78e5c3a922dd3ef3f25cccf4758adb0a1",
+   "bytes": 125
+  },
+  "p5_old-head_timestamp.tsr.b64": {
+   "sha256": "88d8137ca2d3e6c73de889ffd3d191beab9b3ac190120edb6af8ac22d059c0a6",
+   "bytes": 6221
+  },
+  "freetsa_tsa.crt": {
+   "sha256": "8bfb0305bb64e2571ca507552ef3245cb1c2fee8728e0ff8689225081ea13467",
+   "bytes": 2273
+  },
+  "freetsa_cacert.pem": {
+   "sha256": "2151b61137ffa86bf664691ba67e7da0b19f98c758e3d228d5d8ebf27e044438",
+   "bytes": 2833
+  }
+ },
+ "checks": [
+  {
+   "check": "FreeTSA TSA certificate matches provider-published SHA-256",
+   "pass": true,
+   "observed": "8bfb0305bb64e2571ca507552ef3245cb1c2fee8728e0ff8689225081ea13467",
+   "expected": "8bfb0305bb64e2571ca507552ef3245cb1c2fee8728e0ff8689225081ea13467"
+  },
+  {
+   "check": "FreeTSA CA certificate matches provider-published SHA-256",
+   "pass": true,
+   "observed": "2151b61137ffa86bf664691ba67e7da0b19f98c758e3d228d5d8ebf27e044438",
+   "expected": "2151b61137ffa86bf664691ba67e7da0b19f98c758e3d228d5d8ebf27e044438"
+  },
+  {
+   "check": "TSA HTTP submission returned a non-empty reply",
+   "pass": true,
+   "detail": {
+    "status": 200,
+    "content_type": "application/timestamp-reply",
+    "date": "Wed, 29 Jul 2026 08:03:35 GMT",
+    "server": "nginx",
+    "bytes": 4665
+   }
+  },
+  {
+   "check": "OpenSSL verifies reply against the exact timestamp query",
+   "pass": true,
+   "detail": {
+    "argv": [
+     "C:\\Program Files\\Git\\usr\\bin\\openssl.exe",
+     "ts",
+     "-verify",
+     "-in",
+     "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\p5_old-head_timestamp.tsr",
+     "-queryfile",
+     "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\p5_old-head_timestamp.tsq",
+     "-CAfile",
+     "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\freetsa_cacert.pem",
+     "-untrusted",
+     "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\freetsa_tsa.crt"
+    ],
+    "returncode": 0,
+    "stdout": "Verification: OK",
+    "stderr": "Using configuration from /usr/ssl/openssl.cnf\nWarning: certificate from 'C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\freetsa_tsa.crt' with subject '/O=Free TSA/OU=TSA/description=This certificate digitally signs documents and time stamp requests made using the freetsa.org online services/CN=www.freetsa.org/emailAddress=busilezas@mailbox.org/L=Wuerzburg/C=DE/ST=Bayern' is not a CA cert",
+    "pass": true
+   }
+  },
+  {
+   "check": "OpenSSL verifies reply against the distributed signed-head bytes",
+   "pass": true,
+   "detail": {
+    "argv": [
+     "C:\\Program Files\\Git\\usr\\bin\\openssl.exe",
+     "ts",
+     "-verify",
+     "-data",
+     "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\p5_old-head_signed_head_subject.json",
+     "-in",
+     "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\p5_old-head_timestamp.tsr",
+     "-CAfile",
+     "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\freetsa_cacert.pem",
+     "-untrusted",
+     "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\freetsa_tsa.crt"
+    ],
+    "returncode": 0,
+    "stdout": "Verification: OK",
+    "stderr": "Using configuration from /usr/ssl/openssl.cnf\nWarning: certificate from 'C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\freetsa_tsa.crt' with subject '/O=Free TSA/OU=TSA/description=This certificate digitally signs documents and time stamp requests made using the freetsa.org online services/CN=www.freetsa.org/emailAddress=busilezas@mailbox.org/L=Wuerzburg/C=DE/ST=Bayern' is not a CA cert",
+    "pass": true
+   }
+  },
+  {
+   "check": "OpenSSL refuses a one-byte-mutated signed-head subject",
+   "pass": true,
+   "detail": {
+    "argv": [
+     "C:\\Program Files\\Git\\usr\\bin\\openssl.exe",
+     "ts",
+     "-verify",
+     "-data",
+     "C:\\Users\\keith\\AppData\\Local\\Temp\\flexnet_p5_gdf6l2au\\mutated_subject.json",
+     "-in",
+     "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\p5_old-head_timestamp.tsr",
+     "-CAfile",
+     "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\freetsa_cacert.pem",
+     "-untrusted",
+     "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\freetsa_tsa.crt"
+    ],
+    "returncode": 1,
+    "stdout": "Verification: FAILED",
+    "stderr": "Using configuration from /usr/ssl/openssl.cnf\nWarning: certificate from 'C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\freetsa_tsa.crt' with subject '/O=Free TSA/OU=TSA/description=This certificate digitally signs documents and time stamp requests made using the freetsa.org online services/CN=www.freetsa.org/emailAddress=busilezas@mailbox.org/L=Wuerzburg/C=DE/ST=Bayern' is not a CA cert\n100000000A000000:error:17800067:time stamp routines:ts_check_imprints:message imprint mismatch:crypto/ts/ts_rsp_verify.c:508:",
+    "pass": true
+   }
+  },
+  {
+   "check": "OpenSSL parses the TSA response",
+   "pass": true,
+   "detail": {
+    "argv": [
+     "C:\\Program Files\\Git\\usr\\bin\\openssl.exe",
+     "ts",
+     "-reply",
+     "-in",
+     "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\p5_old-head_timestamp.tsr",
+     "-text"
+    ],
+    "returncode": 0,
+    "stdout": "Status info:\nStatus: Granted.\nStatus description: unspecified\nFailure info: unspecified\n\nTST info:\nVersion: 1\nPolicy OID: tsa_policy1\nHash Algorithm: sha512\nMessage data:\n    0000 - a8 ae 5b 6e 09 17 a7 0a-8c 65 93 02 78 5b be c7   ..[n.....e..x[..\n    0010 - 30 fb 3d 7c ea 10 11 59-33 f8 dd af 49 9e 56 9c   0.=|...Y3...I.V.\n    0020 - 3a 01 95 97 94 da 3f 27-6c 20 17 ff b5 1e ac 86   :.....?'l ......\n    0030 - cd 11 a5 ae 65 3f c7 9d-11 72 b8 0f 69 dd 86 90   ....e?...r..i...\nSerial number: 0x069356FB\nTime stamp: Jul 29 08:03:35 2026 GMT\nAccuracy: unspecified\nOrdering: yes\nNonce: unspecified\nTSA: DirName:/O=Free TSA/OU=TSA/description=This certificate digitally signs documents and time stamp requests made using the freetsa.org online services/CN=www.freetsa.org/emailAddress=busilezas@mailbox.org/L=Wuerzburg/C=DE/ST=Bayern\nExtensions:",
+    "stderr": "Using configuration from /usr/ssl/openssl.cnf",
+    "pass": true
+   }
+  }
+ ],
+ "independent_verifier": {
+  "tool": "C:\\Program Files\\Git\\usr\\bin\\openssl.exe",
+  "version": {
+   "argv": [
+    "C:\\Program Files\\Git\\usr\\bin\\openssl.exe",
+    "version"
+   ],
+   "returncode": 0,
+   "stdout": "OpenSSL 3.5.6 7 Apr 2026 (Library: OpenSSL 3.5.6 7 Apr 2026)",
+   "stderr": "",
+   "pass": true
+  },
+  "verification_result": {
+   "argv": [
+    "C:\\Program Files\\Git\\usr\\bin\\openssl.exe",
+    "ts",
+    "-verify",
+    "-data",
+    "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\p5_old-head_signed_head_subject.json",
+    "-in",
+    "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\p5_old-head_timestamp.tsr",
+    "-CAfile",
+    "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\freetsa_cacert.pem",
+    "-untrusted",
+    "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\freetsa_tsa.crt"
+   ],
+   "returncode": 0,
+   "stdout": "Verification: OK",
+   "stderr": "Using configuration from /usr/ssl/openssl.cnf\nWarning: certificate from 'C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\freetsa_tsa.crt' with subject '/O=Free TSA/OU=TSA/description=This certificate digitally signs documents and time stamp requests made using the freetsa.org online services/CN=www.freetsa.org/emailAddress=busilezas@mailbox.org/L=Wuerzburg/C=DE/ST=Bayern' is not a CA cert",
+   "pass": true
+  },
+  "response_information": {
+   "argv": [
+    "C:\\Program Files\\Git\\usr\\bin\\openssl.exe",
+    "ts",
+    "-reply",
+    "-in",
+    "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\public\\flexnet-proof-v1\\witness\\p5_old-head_timestamp.tsr",
+    "-text"
+   ],
+   "returncode": 0,
+   "stdout": "Status info:\nStatus: Granted.\nStatus description: unspecified\nFailure info: unspecified\n\nTST info:\nVersion: 1\nPolicy OID: tsa_policy1\nHash Algorithm: sha512\nMessage data:\n    0000 - a8 ae 5b 6e 09 17 a7 0a-8c 65 93 02 78 5b be c7   ..[n.....e..x[..\n    0010 - 30 fb 3d 7c ea 10 11 59-33 f8 dd af 49 9e 56 9c   0.=|...Y3...I.V.\n    0020 - 3a 01 95 97 94 da 3f 27-6c 20 17 ff b5 1e ac 86   :.....?'l ......\n    0030 - cd 11 a5 ae 65 3f c7 9d-11 72 b8 0f 69 dd 86 90   ....e?...r..i...\nSerial number: 0x069356FB\nTime stamp: Jul 29 08:03:35 2026 GMT\nAccuracy: unspecified\nOrdering: yes\nNonce: unspecified\nTSA: DirName:/O=Free TSA/OU=TSA/description=This certificate digitally signs documents and time stamp requests made using the freetsa.org online services/CN=www.freetsa.org/emailAddress=busilezas@mailbox.org/L=Wuerzburg/C=DE/ST=Bayern\nExtensions:",
+   "stderr": "Using configuration from /usr/ssl/openssl.cnf",
+   "pass": true
+  }
+ },
+ "founder_word_verbatim": "Act on all of these. Use Cigna scratch doc heavily",
+ "attestation": {
+  "tool": "C:\\Users\\keith\\Payer\\Outposts\\Cigna\\serve\\rfc3161_witness.py",
+  "tool_sha256": "eeab2f9c8ec7323a9abe04194203266ba22820376058fd1fb1020fd9be47ea02"
+ }
+}
